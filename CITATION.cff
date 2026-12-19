@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use M-Byte, please cite it as below."
+title: "M-Byte: text units made of a base plus parameters"
+type: software
+authors:
+  - family-names: Petrakis
+    given-names: Petros
+repository-code: "https://github.com/ppetrakis86-tech/Project-M-Byte"
+date-released: 2026-12-19
