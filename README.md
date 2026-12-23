@@ -74,5 +74,9 @@ independently and do not claim to be first. See [docs/RELATED.md](docs/RELATED.m
 Free for research, study and personal use. **For commercial use, please ask first** by opening an issue.
 This is source-available, not "open source" in the OSI sense.
 
+**Text and data mining reserved.** The rights holder expressly reserves the use of this repository (code, texts and
+results) for text and data mining under Article 4(3) of Directive (EU) 2019/790, including to train, fine-tune or
+evaluate AI models. This does not limit uses allowed under Article 3 of that Directive.
+
 Created by **Petros Petrakis (Πέτρος Πετράκης)**. Code, experiments and texts were developed with the help of AI
 assistants. To cite, see [CITATION.cff](CITATION.cff).
